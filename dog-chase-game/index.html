@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Chase Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui-layer">
+            <h1 id="title">Dog Chase Game</h1>
+            <p id="instruction">Press ENTER to Start<br><br>WASD/Arrows to Move<br>SPACE to throw flip-flop</p>
+            <p id="score-display" style="display: none;">Score: <span id="score-value">0</span> / 5</p>
+            <p id="message"></p>
+        </div>
+    </div>
+
+    <!-- Utils & AI -->
+    <script src="utils/helpers.js"></script>
+    <script src="ai/fsm.js"></script>
+
+    <!-- Map -->
+    <script src="map/mapData.js"></script>
+    <script src="map/grid.js"></script>
+
+    <!-- Systems -->
+    <script src="systems/collision.js"></script>
+    <script src="systems/scoring.js"></script>
+    <script src="systems/timer.js"></script>
+
+    <!-- Core -->
+    <script src="core/input.js"></script>
+    <script src="core/renderer.js"></script>
+    <script src="core/game.js"></script>
+
+    <!-- Entities -->
+    <script src="entities/projectile.js"></script>
+    <script src="entities/dog.js"></script>
+    <script src="entities/player.js"></script>
+
+    <!-- Main Entry -->
+    <script src="main.js"></script>
+</body>
+</html>
